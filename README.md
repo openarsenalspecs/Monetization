@@ -67,7 +67,11 @@ Econexus is an AI-driven modular incentive economy engine. It transforms digital
 
 - [**InceptID Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/61ebec428f1ec8cbc5691d90bb525bd56ff72432/InceptID.md)    
 [https://roxanneardary.com/inceptid/](https://roxanneardary.com/inceptid/)  
-InceptID is an open-source AI provenance and authenticity framework. It traces digital media back to its original source and verifies its transformation history across platforms.  
+InceptID is an open-source AI provenance and authenticity framework. It traces digital media back to its original source and verifies its transformation history across platforms.
+
+- [**Linkovate Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/9ea38e6421a90eecaa55f954e3b3aee233d4020c/Linkovate.md)  
+[https://roxanneardary.com/linkovate/](https://roxanneardary.com/linkovate/)
+Linkovate is an AI-powered, industry-agnostic innovation and investment matchmaking platform that connects creators, inventors, entrepreneurs, and innovators with investors and strategic partners through intelligent discovery, protected idea submissions, and personalized opportunity matching. Built around creator rights and fair compensation, Linkovate preserves permanent innovator attribution while supporting profit-sharing, licensing, royalties, equity participation, and smart contract-enabled agreements throughout the commercialization process.
 
 - [**ListingStream Module Specification**](https://github.com/openarsenalspecs/Monetization/blob/931746c1b56b93471d1634a93a66a674d83a2a37/ListingStream.md)    
 [https://roxanneardary.com/listingstream/](https://roxanneardary.com/listingstream/)  
